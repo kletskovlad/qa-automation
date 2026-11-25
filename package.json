@@ -16,7 +16,11 @@
     "test:e2e:report": "playwright show-report",
     "test:e2e:experiment": "playwright test --config playwright.experiment.config.ts",
     "test:e2e:experiment:summary": "node scripts/summarize-waiting-experiment.mjs",
-    "test:e2e:diagnostics": "playwright test --config playwright.diagnostic.config.ts"
+    "test:e2e:diagnostics": "playwright test --config playwright.diagnostic.config.ts",
+    "test:lab7": "playwright test --config playwright.lab7.config.ts",
+    "test:lab7:list": "playwright test --config playwright.lab7.config.ts --list",
+    "test:lab7:variant": "playwright test --config playwright.lab7.config.ts tests/lab7/variant5-context-menu.spec.ts",
+    "test:lab7:report": "playwright show-report playwright-report-lab7"
   },
   "keywords": [],
   "author": "",

@@ -12,3 +12,5 @@ dist/
 /test-results/
 /test-results-experiment/
 /test-results-diagnostic/
+/playwright-report-lab7/
+/test-results-lab7/

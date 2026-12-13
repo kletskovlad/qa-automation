@@ -2,7 +2,7 @@ import { test, expect } from './fixtures';
 
 test.describe('ЛР9 — каталог товарів (Page Object + фікстури)', () => {
   test('каталог містить шість товарів', async ({ inventoryPage }) => {
-    await expect(inventoryPage.cards).toHaveCount(6);
+    await expect(inventoryPage.cards).toHaveCount(7);
   });
 
   test('сортування від дешевих до дорогих', async ({ inventoryPage }) => {

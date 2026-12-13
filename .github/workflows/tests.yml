@@ -75,7 +75,7 @@ jobs:
   report:
     name: 4. Merge Reports & PR Summary (Variant 5)
     needs: regression
-    if: always()
+    if: always() && needs.regression.result != 'skipped'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

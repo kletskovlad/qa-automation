@@ -1,0 +1,62 @@
+[
+  {
+    "value": "O'Connor",
+    "reason": "класичний прямий апостроф (ASCII 0x27)"
+  },
+  {
+    "value": "D’Angelo",
+    "reason": "типографський правий апостроф (Unicode U+2019)"
+  },
+  {
+    "value": "M`Kay",
+    "reason": "зворотний апостроф / гравіс (backtick)"
+  },
+  {
+    "value": "Квітко-Основ'яненко",
+    "reason": "кирилиця з дефісом та апострофом"
+  },
+  {
+    "value": "Garcia-Lopez-Martinez",
+    "reason": "подвійний дефіс у складеному прізвищі"
+  },
+  {
+    "value": "-HyphenStart",
+    "reason": "дефіс на початку рядка"
+  },
+  {
+    "value": "Van Der Waals",
+    "reason": "кілька слів через внутрішні пробіли"
+  },
+  {
+    "value": "   Smith   ",
+    "reason": "початкові та кінцеві пробіли (leading/trailing spaces)"
+  },
+  {
+    "value": "   ",
+    "reason": "рядок, що складається виключно з пробілів"
+  },
+  {
+    "value": "",
+    "reason": "порожнє прізвище (обов’язкове поле)"
+  },
+  {
+    "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reason": "дуже довге прізвище (150 символів без пробілів)"
+  },
+  {
+    "value": "Smith123",
+    "reason": "літери в поєднанні з цифрами"
+  },
+  {
+    "value": "123456",
+    "reason": "прізвище виключно з цифр"
+  },
+  {
+    "value": "Kovalenko 🚀🔥",
+    "reason": "текст із символами емодзі (суррогатні пари UTF-16)"
+  },
+  {
+    "value": "Müller-Sørensen",
+    "reason": "діакритичні знаки європейських алфавітів (умлаут, перекреслене o)"
+  }
+]

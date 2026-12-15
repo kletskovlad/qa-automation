@@ -1,6 +1,4 @@
-node_modules/
-coverage/
-dist/
-.env
-.DS_Store
-*.log
+﻿node_modules/
+.auth/
+playwright-report*/
+test-results*/
